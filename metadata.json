@@ -1,0 +1,5 @@
+{
+  "name": "Copy of DocuDiff AI",
+  "description": "Intelligent PDF comparison tool that visualizes changes between document versions using Gemini AI.",
+  "requestFramePermissions": []
+}
